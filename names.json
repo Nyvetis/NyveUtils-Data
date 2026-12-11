@@ -1,6 +1,6 @@
 {
   "Nyvetis": {
-    "display": "Furry ᓚᘏᗢ",
+    "display": "ᓚᘏᗢ",
     "effect": "chroma",
     "colors": ["#BCA684", "#E8D5B7", "#FFF3E0"],
     "speed": 1.0,
@@ -39,7 +39,7 @@
   "italic": false
   },
   "Klourei": {
-  "display": "BestSwedishGuy",
+  "display": "BestDefaultSwedishGuy",
   "effect": "chroma",
   "colors": ["#006AA7", "#FECC00"],
   "speed": 1.5,
