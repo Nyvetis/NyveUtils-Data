@@ -39,7 +39,7 @@
   "italic": false
   },
   "Klourei": {
-  "display": "BestDefaultSwedishGuy",
+  "display": "BestSwedishGuy",
   "effect": "chroma",
   "colors": ["#006AA7", "#FECC00"],
   "speed": 1.5,
